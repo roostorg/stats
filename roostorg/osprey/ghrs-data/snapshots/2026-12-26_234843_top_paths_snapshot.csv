@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/roostorg/osprey,186,119
+/roostorg/osprey/issues,25,14
+/roostorg/osprey/pulls,17,9
+/roostorg/osprey/blob/main/docs/rules.md,12,4
+/roostorg/osprey/pull/688,10,4
+/roostorg/osprey/releases,9,9
+/roostorg/osprey/blob/main/docs/images/query-and-charts.png,7,6
+/roostorg/osprey/issues/494,7,5
+/roostorg/osprey/issues/603,6,5
+/roostorg/osprey/blob/039244842850564318970a59779c8781eb927872/osprey_worker/src/osprey/engine/stdlib/udfs/rules.py,6,4
